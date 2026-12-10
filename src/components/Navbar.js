@@ -17,6 +17,8 @@ export default function Navbar() {
         </Link>
         <div className="flex items-center gap-5 text-sm font-medium">
           {user && <Link href="/dashboard" className="text-rose-300 hover:text-white font-bold">Control Dashboard</Link>}
+          <a href="https://frontend-client-six-green.vercel.app" target="_blank" rel="noreferrer" className="hidden md:inline text-xs text-emerald-300 hover:underline">Client Portal ↗</a>
+          <a href="https://frontend-owner-zeta.vercel.app" target="_blank" rel="noreferrer" className="hidden md:inline text-xs text-amber-300 hover:underline">Owner Portal ↗</a>
           {user ? (
             <div className="flex items-center gap-3">
               <span className="text-xs font-semibold">{user.name}</span>
